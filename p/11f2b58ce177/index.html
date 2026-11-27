@@ -1,101 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en"  prefix="og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>My Website</title>
-
+<title>😘 Come Watch My Live Show</title>
 <link rel="canonical" href="https://turukku.github.io/p/11f2b58ce177/">
-
-<meta property="og:title" content="My Website">
+<meta property="og:title" content="😘 Come Watch My Live Show">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://turukku.github.io/p/11f2b58ce177/">
-<meta property="og:image" content="https://placehold.co/1200x630/png">
-<meta property="og:image:alt" content="My Website">
+<meta property="og:image" content="https://8f2f9184f.camsuper.live/9184fda0702ed">
+<meta property="og:image:alt" content="😘 Come Watch My Live Show">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="My Website">
-<meta name="twitter:image" content="https://placehold.co/1200x630/png">
+<meta name="twitter:title" content="😘 Come Watch My Live Show">
+<meta name="twitter:image" content="https://8f2f9184f.camsuper.live/9184fda0702ed">
 
-<meta http-equiv="refresh" content="3;url=https://example.com/">
-
+<meta http-equiv="refresh" content="0;url=https://raw.githubusercontent.com/allfansz/imgbox/main/e68246b7-e984-44b9-93b9-e1e82318d3c4-ssstwitter.com_1795371393534-ezgif.com-video-to-webp-converter.webp">
 <style>
-*{box-sizing:border-box}
-html,body{min-height:100%;margin:0}
-body{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:24px;
-  background:#0b1020;
-  color:#fff;
-  font-family:Arial,sans-serif;
-}
-.container{
-  width:100%;
-  max-width:440px;
-  padding:28px;
-  border:1px solid #26334c;
-  border-radius:18px;
-  background:#121b2d;
-  text-align:center;
-}
-.thumbnail{
-  width:100%;
-  aspect-ratio:16/9;
-  object-fit:cover;
-  border-radius:12px;
-  background:#1c2940;
-}
-h1{font-size:21px;line-height:1.4;margin:20px 0 10px}
-p{font-size:14px;color:#aab6cb;line-height:1.6}
-.destination{
-  display:block;
-  overflow-wrap:anywhere;
-  margin:15px 0;
-  color:#a9bcff;
-  font-size:13px;
-}
-.button{
-  display:block;
-  padding:13px 18px;
-  border-radius:9px;
-  background:#6688ff;
-  color:white;
-  text-decoration:none;
-  font-weight:bold;
-  margin-top:18px;
-}
+html,body{width:100%;height:100%;margin:0}
+body{display:flex;align-items:center;justify-content:center}
+.loader{border:3px solid #f7f7f7;border-radius:50%;border-top:3px solid #292b2c;width:64px;height:64px;-webkit-animation:spin 2s linear infinite;animation:spin 2s linear infinite}
+@-webkit-keyframes spin{0%{-webkit-transform:rotate(0)}100%{-webkit-transform:rotate(360deg)}}
+@keyframes spin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
 </style>
+
 </head>
 
 <body>
-<main class="container">
-  <img class="thumbnail" src="https://placehold.co/1200x630/png" alt="My Website">
-  <h1>My Website</h1>
-  <p>You are leaving this page and will be redirected shortly.</p>
-  <span class="destination">https://example.com/</span>
-  <p>Redirecting in 3 seconds...</p>
-  <a class="button" href="https://example.com/" rel="noopener noreferrer">
-    Continue to destination
-  </a>
-</main>
+<div class="loader"></div>
 
 <script>
-(() => {
-  const destination = "https://example.com/";
-  const delay = 3;
-
-  if (delay === 0) {
-    location.replace(destination);
-    return;
-  }
-
-  setTimeout(() => {
-    location.replace(destination);
-  }, delay * 1000);
-})();
+const REDIRECT_URL=https://raw.githubusercontent.com/allfansz/imgbox/main/e68246b7-e984-44b9-93b9-e1e82318d3c4-ssstwitter.com_1795371393534-ezgif.com-video-to-webp-converter.webp;
+function cookieKey(url){let h=2166136261;for(let i=0;i<url.length;i++){h^=url.charCodeAt(i);h=Math.imul(h,16777619)}return'redirect_'+(h>>>0).toString(16)}
+setTimeout(()=>{const key=cookieKey(REDIRECT_URL);document.cookie=key+'='+encodeURIComponent(REDIRECT_URL)+';Max-Age=2592000;Path=/;SameSite=Lax;Secure';location.replace(REDIRECT_URL)},1000);
 </script>
 </body>
 </html>
